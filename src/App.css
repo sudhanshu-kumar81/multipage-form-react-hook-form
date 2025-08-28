@@ -1,0 +1,33 @@
+.Main-Container {
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center;   
+  gap: 20px;  
+  /* background: blue;            */
+}
+
+.page-content {
+  width: 100%;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.stepper-button {
+  padding: 12px 36px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.stepper-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
