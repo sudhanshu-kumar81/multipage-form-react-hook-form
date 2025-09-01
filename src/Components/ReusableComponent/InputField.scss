@@ -1,0 +1,43 @@
+.form-group {
+  display: flex;
+  flex-direction: row; // label and input on same row
+  align-items: center;
+  margin-bottom: 1.2rem;
+  width: 100%;
+  // background-color: red;
+
+  label {
+    width: 95%;
+    font-weight: 600;
+    font-size: 1rem;
+    color: #333;
+    // margin: 10px;
+
+  }
+
+  input {
+    width: 95%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    outline: none;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+
+    &:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+    }
+
+    &.invalid {
+      border-color: red;
+      // background-color: #ffe6e6;
+    }
+  }
+
+  .required {
+    color: red;
+    font-size: 0.9rem;
+    margin-top: 4px; // small gap under input
+  }
+}

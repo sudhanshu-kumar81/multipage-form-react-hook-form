@@ -3,7 +3,9 @@ import { ContactInfo } from "./ContactInfo";
 import { PersonalInfo } from "./PersonalInfo";
 import { Preferences } from "./Preferences";
 import { ReviewAndSubmit } from "./ReviewAndSubmit";
-
+export const options=['Male', 'Female', 'Don’t want to Disclose'];
+export const NotificationOptions=['Email', 'SMS', 'WhatsApp']
+export const LanguageOptions=['English', 'Hindi']
 export const stepFields = [
   ['FirstName', 'LastName', 'Gender', 'date'],   // Step 0  personal info
   ['Email', 'Phone','Country','State','PinCode','addressLine1','addressLine2',],  //step1                          // Step 1
@@ -11,6 +13,7 @@ export const stepFields = [
   ['Notification','Language','NotificationType'],                               // Step 3
   ['acceptTerms']                                             // Step 4, review
 ];
+export const CountryOptions=['India', 'USA']
 
 
 export const pageNo=(page)=>{
