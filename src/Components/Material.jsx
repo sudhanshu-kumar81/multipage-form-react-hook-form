@@ -14,6 +14,7 @@ export const stepFields = [
   ['acceptTerms']                                             // Step 4, review
 ];
 export const CountryOptions=['India', 'USA']
+export const totalSteps=5;
 
 
 export const pageNo=(page)=>{

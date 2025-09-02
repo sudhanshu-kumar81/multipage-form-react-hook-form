@@ -1,5 +1,4 @@
 import React from "react";
-import '../App.css';
 
 export const Stepper = ({ step, totalSteps }) => {
   const arr = ["Personal Info", "Contact Info", "Account SetUp", "Preferences", "Review And Submit"];

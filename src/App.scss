@@ -1,0 +1,108 @@
+// ✅ Define variables for reusability
+$primary-color: #4caf50;
+$disabled-color: #ccc;
+$font-family: sans-serif;
+
+// ✅ Outer layout
+.outer-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // background-color: pink;
+
+  .inner-container {
+    // background-color: blue;
+    border: 1px solid gray;
+    width: 40vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 50px;
+  }
+}
+
+// ✅ Reusable container for FormProvider
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  // background-color: red;
+
+  .personal-form {
+    // background: yellow;
+    max-width: 850px;
+    min-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+// ✅ Main Form Content
+.Main-Container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+
+  .page-content {
+    width: 100%;
+  }
+
+  .button-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    .stepper-button {
+      padding: 12px 36px;
+      border: none;
+      background-color: $primary-color;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s ease;
+
+      &:disabled {
+        background-color: $disabled-color;
+        cursor: not-allowed;
+      }
+    }
+  }
+}
+
+// ✅ Stepper Styles
+.stepper-container {
+  max-width: 400px;
+  padding-top: 20px;
+  margin: 30px auto;
+  font-family: $font-family;
+
+  .stepper-header {
+    margin-bottom: 8px;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  .stepper-bar-container {
+    width: 400px;
+    margin-top: 20px;
+    background-color: #eee;
+    border-radius: 8px;
+    height: 22px;
+    overflow: hidden;
+
+    .stepper-bar {
+      background-color: $primary-color;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+  }
+}

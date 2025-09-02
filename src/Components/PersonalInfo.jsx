@@ -4,6 +4,10 @@ import { SelectField } from './ReusableComponent/SelectField';
 import { options } from './Material';
 
 export const PersonalInfo = () => {
+  const today = new Date();
+const twentyYearsAgo = new Date(today.getFullYear() - 20, today.getMonth(), today.getDate());
+const maxDate = twentyYearsAgo.toISOString().split('T')[0]; // format YYYY-MM-DD
+
   return (
     <div className="container">
       <div className="personal-form">
@@ -32,6 +36,8 @@ export const PersonalInfo = () => {
           type="date"
           requiredMsg
           validation={{ required: 'Date is Required' }}
+          min="1900-01-01"
+          max={maxDate}
         />
       </div>
     </div>
